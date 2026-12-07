@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://back-home-thrift-shop-demo.up.railway.app/sitemap.xml

@@ -1,0 +1,9 @@
+{
+  "name": "back-home-thrift-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Back Home Thrift Shop — thrift & secondhand store, 9161 FM 1998 off Harkins Lane, Scottsville, TX (websites lane)",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" }
+}

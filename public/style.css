@@ -1,0 +1,145 @@
+/* Back Home Thrift Shop — Scottsville TX — hand-rolled template v2 (2026-12-07) */
+:root {
+  --paper: #f7f1e4;
+  --card: #fffcf4;
+  --ink: #2b261e;
+  --ink-soft: #57493a;
+  --pine: #33493c;
+  --pine-deep: #26372e;
+  --marigold: #b97a2b;
+  --brick: #9c4232;
+  --line: #e0d5bd;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, .serif {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--pine-deep);
+}
+a { color: var(--pine); }
+a:hover { color: var(--marigold); }
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 22px; }
+.skip {
+  position: absolute; left: -9999px; top: 0; background: var(--pine-deep); color: #fff;
+  padding: 10px 16px; border-radius: 0 0 8px 0; z-index: 99;
+}
+.skip:focus { left: 0; }
+
+/* header */
+.top { background: var(--pine-deep); color: var(--paper); position: sticky; top: 0; z-index: 50; }
+.topwrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 12px; padding-bottom: 12px; flex-wrap: wrap; }
+.brand { color: var(--paper); text-decoration: none; font-family: Georgia, serif; font-size: 1.25rem; font-weight: 700; letter-spacing: 0.2px; display: flex; flex-direction: column; line-height: 1.15; }
+.brand small { font-family: system-ui, sans-serif; font-size: 0.68rem; font-weight: 500; letter-spacing: 1.6px; text-transform: uppercase; color: #cbb98f; }
+.top nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.top nav a { color: #eee4cd; text-decoration: none; padding: 8px 12px; border-radius: 8px; font-size: 0.95rem; }
+.top nav a:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
+.top nav a.navcta { background: var(--marigold); color: #241a0c; font-weight: 650; margin-left: 6px; }
+.top nav a.navcta:hover { background: #cd8a35; color: #241a0c; }
+
+/* hero */
+.hero { background: linear-gradient(180deg, #f9f4e9 0%, var(--paper) 78%); border-bottom: 1px solid var(--line); padding: 64px 0 40px; text-align: center; }
+.eyebrow { font-size: 0.8rem; letter-spacing: 2.2px; text-transform: uppercase; color: var(--marigold); font-weight: 700; margin-bottom: 14px; }
+.hero h1 { font-size: clamp(2.3rem, 6vw, 3.6rem); margin-bottom: 10px; }
+.tagline { font-family: Georgia, serif; font-style: italic; font-size: clamp(1.15rem, 3vw, 1.5rem); color: var(--brick); margin-bottom: 18px; }
+.hero .sub { max-width: 640px; margin: 0 auto 26px; color: var(--ink-soft); }
+.herocta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  display: inline-block; padding: 12px 22px; border-radius: 999px; text-decoration: none;
+  border: 1.5px solid var(--pine); color: var(--pine); font-weight: 650; font-size: 0.98rem; background: transparent;
+}
+.btn:hover { background: rgba(51, 73, 60, 0.08); color: var(--pine); }
+.btn.solid { background: var(--pine); color: #f4eedd; border-color: var(--pine); }
+.btn.solid:hover { background: var(--pine-deep); color: #fff; }
+.hoursline { margin-top: 26px; font-size: 0.92rem; color: var(--ink-soft); }
+.hoursline b { color: var(--pine-deep); }
+
+/* ribbon divider */
+.ribbon { display: block; margin: 26px auto 0; width: min(420px, 82%); height: 26px; }
+
+/* sections */
+.sec { padding: 52px 0; }
+.sec + .sec { padding-top: 8px; }
+.kicker { font-size: 0.78rem; letter-spacing: 2px; text-transform: uppercase; color: var(--marigold); font-weight: 750; margin-bottom: 8px; }
+.sec h2 { font-size: clamp(1.5rem, 3.4vw, 2.1rem); margin-bottom: 12px; }
+.lede { max-width: 720px; color: var(--ink-soft); margin-bottom: 10px; }
+.morelink { margin-top: 16px; }
+
+/* department grid */
+.deptgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-top: 22px; }
+.dept {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 16px;
+  box-shadow: 0 1px 0 rgba(43, 38, 30, 0.04);
+}
+.dept b { display: block; font-family: Georgia, serif; font-size: 1.06rem; color: var(--pine-deep); margin-bottom: 6px; }
+.dept span { font-size: 0.92rem; color: var(--ink-soft); }
+.dept.coffee { border-style: dashed; }
+.dept.coffee b::after { content: " · planned"; font-family: system-ui, sans-serif; font-size: 0.66rem; letter-spacing: 1px; text-transform: uppercase; color: var(--marigold); vertical-align: 2px; }
+
+/* quote blocks — p.qattrib for attributions (footer tag collides with footer-identical gate) */
+.qattrib { font-size: 0.88rem; color: var(--ink-soft); margin-top: 8px; font-style: normal; }
+blockquote { border-left: 3px solid var(--marigold); padding: 4px 0 4px 18px; margin: 18px 0; font-family: Georgia, serif; font-style: italic; font-size: 1.08rem; color: var(--ink); max-width: 720px; }
+
+/* bands */
+.band { background: var(--pine-deep); color: #efe7d2; padding: 46px 0; text-align: center; }
+.band h2 { color: #f6efdd; font-size: clamp(1.4rem, 3vw, 1.9rem); margin-bottom: 10px; }
+.band p { max-width: 640px; margin: 0 auto 8px; color: #d8cdb2; }
+.band .btn { margin-top: 14px; border-color: #d8cdb2; color: #f2ead6; }
+.band .btn:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+
+/* pages: article layout */
+.pagehead { padding: 46px 0 8px; }
+.pagehead h1 { font-size: clamp(1.9rem, 4.6vw, 2.7rem); margin-bottom: 8px; }
+.pagehead .sub { color: var(--ink-soft); max-width: 700px; }
+.crumbs { font-size: 0.85rem; color: var(--ink-soft); margin-bottom: 14px; }
+.crumbs a { color: var(--pine); text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; }
+.prose p { margin-bottom: 14px; max-width: 760px; }
+.prose ul { margin: 0 0 16px 22px; max-width: 720px; }
+.prose li { margin-bottom: 6px; }
+
+/* hours table */
+.hourtable { border-collapse: collapse; margin: 14px 0 20px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.hourtable caption { text-align: left; padding: 10px 14px; font-weight: 700; color: var(--pine-deep); background: #f2ead6; }
+.hourtable td, .hourtable th { padding: 9px 16px; text-align: left; font-size: 0.95rem; border-top: 1px solid var(--line); }
+.hourtable th { font-weight: 650; color: var(--ink); }
+.hourtable .closed { color: #8b7f6b; }
+
+/* map */
+.mapframe { width: 100%; border: 1px solid var(--line); border-radius: 14px; height: 340px; background: #efe8d8; }
+.mapcell { margin: 18px 0 8px; }
+
+/* contact form */
+form.contact { max-width: 560px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+form.contact label { display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px; font-size: 0.9rem; font-weight: 650; color: var(--pine-deep); }
+form.contact input, form.contact textarea {
+  font: inherit; padding: 10px 12px; border: 1px solid #cfc3a8; border-radius: 10px; background: #fffdf6; color: var(--ink);
+}
+form.contact input:focus, form.contact textarea:focus { outline: 2px solid var(--marigold); outline-offset: 1px; border-color: var(--marigold); }
+form.contact textarea { min-height: 120px; resize: vertical; }
+.formnote { font-size: 0.85rem; color: var(--ink-soft); margin-top: 10px; max-width: 560px; }
+
+/* info cards row */
+.infocard { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin-bottom: 14px; }
+.infocard b { color: var(--pine-deep); }
+
+/* footer */
+.foot { background: var(--pine-deep); color: #e9e0c9; padding: 40px 0 46px; margin-top: 56px; }
+.foot .fbrand { font-family: Georgia, serif; font-size: 1.25rem; font-weight: 700; color: #f6efdd; margin-bottom: 10px; }
+.foot p { margin-bottom: 6px; font-size: 0.95rem; }
+.foot a { color: #e9e0c9; }
+.foot .fine { font-size: 0.82rem; color: #b7ab8d; margin-top: 12px; }
+
+@media (max-width: 640px) {
+  .topwrap { justify-content: center; text-align: center; }
+  .hero { padding-top: 44px; }
+  .sec { padding: 40px 0; }
+  .mapframe { height: 280px; }
+}
