@@ -45,3 +45,7 @@ Source of record: Marshall News Messenger 2026-12-07 "Scottsville native returns
     corner watermark; store14 no signage. Sources: Canon EOS Rebel T7 (press photographer, store1-7) + iPhone 12 Pro
     dated 2026-11-19 (store10-15, shop-submitted press-kit class). NOT GBP/IG/FB listing photos → photos-first HOLD
     stands; press set documented as owner-approval fast path on the gallery card.
+17. GBP harvest homonym hit (2026-12-07, build card): shop_photos.py --slug back-home-thrift-shop returned OK|5/5,
+    fid 0x863bb2b1cfb455f9:0x1cceab6bbff4f38b, but receipt detail_name = "Back Home Collection" = the DeRidder LA
+    homonym (fact 15). Vision check: 5 interior merch shots (quilts/fabric/lamp), ZERO signage → ownership unconfirmable.
+    DO NOT INJECT; receipt kept at photos/photos_receipt.json as evidence. Gallery card t_f7335d83 owns the HOLD.

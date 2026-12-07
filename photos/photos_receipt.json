@@ -1,0 +1,54 @@
+{
+ "slug": "back-home-thrift-shop",
+ "biz": "Back Home Thrift Shop",
+ "detail_name": "Back Home Collection",
+ "matched_name": "Back Home Thrift Shop\\",
+ "matched_addr": "",
+ "fid": "0x863bb2b1cfb455f9:0x1cceab6bbff4f38b",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-07T11:44:18-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc8PW7kPtzilL87cf6hkEQqUMtuUJi9aaZYm6iNCDr98xFt3F2z05JttUAW3KzP0jqslYb1cqxLXPQewmVe1wdawoKmwQMQ6SEzInmjwuXy6uprFHKpe-fTfLsWBZgffVdCg5vV4A=w900-h675-p-k-no",
+   "bytes": 233848,
+   "w": 900,
+   "h": 675,
+   "sha256": "7f3e0077e3a0a952"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd_V0YyBZxrvw4C08k1btiaWufEspbPXS4fmOxCBIyJ77mb1cGS9XA0umlX1Clja2Tr1JckslEgYhPMm_hVacd2EPPTMFIBg4-h15LLnfhBt_xkKyJh3yNkYoj0zyeAsMJ_XIv5Og=w900-h675-p-k-no",
+   "bytes": 184558,
+   "w": 900,
+   "h": 675,
+   "sha256": "fa0dd6f9c977ba1e"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfS_RDSC_mSrse6gGdhg1if_srhu493vA_cmaQqJaEDl3V2amLcUmnXOqK1lCeBXV-s_FzTN0MRHgUg1MLCpZIv8Vo0ViUA4ZzabKeVUf1GBJw2zrezPuuka-ZK97-J-0xD7WU=w900-h675-p-k-no",
+   "bytes": 205859,
+   "w": 900,
+   "h": 675,
+   "sha256": "fd63f492b37f9046"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVOyUxZkyRTXA-B86kk73BB3yPT-_sFJiAwAiGlnaL5KqRXG9KcYqJXIgpMeYDIOAGOKMTZpM_gghL0rzP7J8XTENdGjfYtxYSc33IKKE9TCP6c293tQATQNNEylodhpWf1eM=w900-h675-p-k-no",
+   "bytes": 189580,
+   "w": 900,
+   "h": 675,
+   "sha256": "1f7dd7fa491688e9"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfarP3vKo_YPPJVAAEcfQj3AOB44tjqYjr5RsUHOs07-jYSJj0zXyEhj0QQ_adYGE6nnCS74x4kn2R80Oon7vQ3E7y6srftPmkC6F18488aCzdUuxxHn4plV4v8JuGozlHNGdKj_w=w900-h675-p-k-no",
+   "bytes": 241811,
+   "w": 900,
+   "h": 675,
+   "sha256": "c662e17ae9b1f6a7"
+  }
+ ],
+ "photos_available_on_listing": 5
+}
